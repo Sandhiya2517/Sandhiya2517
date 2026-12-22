@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi 👋, I'm Sandhiya M
 
-<!--
-**Sandhiya2517/Sandhiya2517** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 B.Tech Information Technology Student
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an enthusiastic IT student interested in programming, software development and exploring new technologies.
+
+### 💻 Technical Skills
+
+- Java
+- python
+- SQL
+- Android Development
+- Cloud Computing
+
+### 🌱 Currently Learning
+
+- Data Structures and Algorithms
+- Problem Solving
+- DevOps
+- Cloud Computing
+- Amazon Web Services (AWS)
+- Linux Fundamentals
+
+### 🎯 My Goals
+
+- Build real-world projects.
+- Improve my coding skills.
+- Explore new technologies.
+- Grow as a Software Developer.
+
+### 📫 Connect With Me
+
+- GitHub: [Sandhiya2517](https://github.com/Sandhiya2517)
+
+---
+
+⭐ Thanks for visiting my profile!
